@@ -1,0 +1,5 @@
+[console_scripts]
+laser_sim = laser_sim.laser_publisher:main
+pointcloud_sim = laser_sim.pointcloud_publisher:main
+tf_complete = laser_sim.tf_complete:main
+

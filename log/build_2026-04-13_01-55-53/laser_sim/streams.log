@@ -1,0 +1,23 @@
+[0.673s] Invoking command in '/home/bing/laser_sim_ws/src/laser_sim': PYTHONPATH=/home/bing/laser_sim_ws/build/laser_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bing/laser_sim_ws/install/laser_sim/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/laser_sim build --build-base /home/bing/laser_sim_ws/build/laser_sim/build install --record /home/bing/laser_sim_ws/build/laser_sim/install.log --install-scripts $base/lib/laser_sim --single-version-externally-managed install_data
+[0.903s] running egg_info
+[0.903s] writing ../../build/laser_sim/laser_sim.egg-info/PKG-INFO
+[0.904s] writing dependency_links to ../../build/laser_sim/laser_sim.egg-info/dependency_links.txt
+[0.904s] writing entry points to ../../build/laser_sim/laser_sim.egg-info/entry_points.txt
+[0.905s] writing requirements to ../../build/laser_sim/laser_sim.egg-info/requires.txt
+[0.905s] writing top-level names to ../../build/laser_sim/laser_sim.egg-info/top_level.txt
+[0.944s] reading manifest file '../../build/laser_sim/laser_sim.egg-info/SOURCES.txt'
+[0.944s] writing manifest file '../../build/laser_sim/laser_sim.egg-info/SOURCES.txt'
+[0.945s] running build
+[0.945s] running build_py
+[0.945s] running install
+[0.946s] running install_lib
+[0.948s] running install_data
+[0.948s] running install_egg_info
+[0.950s] removing '/home/bing/laser_sim_ws/install/laser_sim/lib/python3.8/site-packages/laser_sim-0.0.0-py3.8.egg-info' (and everything under it)
+[0.950s] Copying ../../build/laser_sim/laser_sim.egg-info to /home/bing/laser_sim_ws/install/laser_sim/lib/python3.8/site-packages/laser_sim-0.0.0-py3.8.egg-info
+[0.951s] running install_scripts
+[0.971s] Installing laser_sim script to /home/bing/laser_sim_ws/install/laser_sim/lib/laser_sim
+[0.971s] Installing pointcloud_sim script to /home/bing/laser_sim_ws/install/laser_sim/lib/laser_sim
+[0.972s] Installing tf_complete script to /home/bing/laser_sim_ws/install/laser_sim/lib/laser_sim
+[0.972s] writing list of installed files to '/home/bing/laser_sim_ws/build/laser_sim/install.log'
+[0.995s] Invoked command in '/home/bing/laser_sim_ws/src/laser_sim' returned '0': PYTHONPATH=/home/bing/laser_sim_ws/build/laser_sim/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/bing/laser_sim_ws/install/laser_sim/lib/python3.8/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/laser_sim build --build-base /home/bing/laser_sim_ws/build/laser_sim/build install --record /home/bing/laser_sim_ws/build/laser_sim/install.log --install-scripts $base/lib/laser_sim --single-version-externally-managed install_data

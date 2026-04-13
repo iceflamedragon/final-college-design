@@ -1,0 +1,23 @@
+running egg_info
+writing ../../build/laser_sim/laser_sim.egg-info/PKG-INFO
+writing dependency_links to ../../build/laser_sim/laser_sim.egg-info/dependency_links.txt
+writing entry points to ../../build/laser_sim/laser_sim.egg-info/entry_points.txt
+writing requirements to ../../build/laser_sim/laser_sim.egg-info/requires.txt
+writing top-level names to ../../build/laser_sim/laser_sim.egg-info/top_level.txt
+reading manifest file '../../build/laser_sim/laser_sim.egg-info/SOURCES.txt'
+writing manifest file '../../build/laser_sim/laser_sim.egg-info/SOURCES.txt'
+running build
+running build_py
+running install
+running install_lib
+running install_data
+creating /home/bing/laser_sim_ws/install/laser_sim/share/laser_sim/launch
+copying launch/laser_slam.launch.py -> /home/bing/laser_sim_ws/install/laser_sim/share/laser_sim/launch
+running install_egg_info
+removing '/home/bing/laser_sim_ws/install/laser_sim/lib/python3.8/site-packages/laser_sim-0.0.0-py3.8.egg-info' (and everything under it)
+Copying ../../build/laser_sim/laser_sim.egg-info to /home/bing/laser_sim_ws/install/laser_sim/lib/python3.8/site-packages/laser_sim-0.0.0-py3.8.egg-info
+running install_scripts
+Installing laser_sim script to /home/bing/laser_sim_ws/install/laser_sim/lib/laser_sim
+Installing pointcloud_sim script to /home/bing/laser_sim_ws/install/laser_sim/lib/laser_sim
+Installing tf_complete script to /home/bing/laser_sim_ws/install/laser_sim/lib/laser_sim
+writing list of installed files to '/home/bing/laser_sim_ws/build/laser_sim/install.log'
